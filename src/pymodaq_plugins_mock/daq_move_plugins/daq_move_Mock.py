@@ -24,7 +24,7 @@ class DAQ_Move_Mock(DAQ_Move_base):
     data_actuator_type = DataActuatorType.DataActuator
     params = \
         [
-            {'title': 'Tau (ms):', 'name': 'tau', 'type': 'int', 'value': ActuatorWrapperWithTauMultiAxes._tau * 1000,
+            {'title': 'Tau (ms):', 'name': 'tau', 'type': 'int', 'value': 3000,
              'tip': 'Characteristic evolution time'},
              ] + comon_parameters_fun(axis_names=_axis_names)
 
